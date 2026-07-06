@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart quantity</title>
+</head>
+<body>
+    
+    <p>cart quantity </p>
+    <button onclick = "alert('hello')">hello</button>
+    <button id = "showquantity" onclick = "console.log(cartquantity)">show quantity</button>
+     <button onclick = " cartquantity = cartquantity + 1 ; console.log(`cartquantity : ${cartquantity}, `),showquantity()">add to cart</button> 
+
+     <button onclick =  " cartquantity = cartquantity + 2 ; console.log(`cartquantity : ${cartquantity}, `),showquantity()">+2</button>
+     
+     
+     <button onclick = "cartquantity = cartquantity + 3 ; console.log(`cart quantity : ${cartquantity}`),showquantity()">+3</button>
+
+
+     <button onclick = " cartquantity = cartquantity + 4 ; console.log(`cartquantity : ${cartquantity}`),showquantity()" >+4</button>
+     <button onclick = " cartquantity = cartquantity + 5 ; console.log(`cartquantity : ${cartquantity}`),showquantity()" >+5</button>
+
+     <button onclick ="cartquantity -=1; console.log(`cart quantity : ${cartquantity}`), showquantity()">remove from cart</button>
+
+     <button onclick ="cartquantity -=2; console.log(`cart quantity : ${cartquantity}`), showquantity()">remove from cart by 2</button>
+
+     <button onclick ="cartquantity = cartquantity-3; console.log(`cart quantity : ${cartquantity}`),showquantity()">remove from cart by 3</button>
+
+
+
+     
+     <button onclick = "cartquantity = 0 ; console.log('cartquantity was reset'); console.log('cartquantity = 0'),showquantity2()"> reset cart </button>
+
+     <p class = "cartquantity-7">
+    </p>
+    <script src = "cart.js"></script>
+   
+</body>
+</html>
